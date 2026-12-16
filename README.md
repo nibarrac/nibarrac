@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Natalia
 
-<!--
-**nibarrac/nibarrac** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+PhD student in Medical Sciences and Innovation at Universidad del Desarrollo (Chile),
+working at the Clinical Neurogenetics Lab (LNGC, ICIM-UDD).
 
-Here are some ideas to get you started:
+## Research
+- Common and rare variant burden in vesicular trafficking, autophagy-lysosome
+  and mitochondrial pathways as modifiers of Parkinson's disease
+- Clinical expressivity in *LRRK2* and *GBA1* carriers and idiopathic PD
+- Polygenic risk scores 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools I work with
+R - Python - PLINK - PRSet - SKAT-O - Bash
+
+## Background
+Physical therapist by training, MSc in Technology Management and
+MSc in Medical Sciences and Innovation.
+
+## Contact
+[ORCID](https://orcid.org/0000-0002-5185-2196) ·
+[LinkedIn](https://www.linkedin.com/in/natalia-ibarra-cort%C3%A9s/) ·
+n.ibarrac@udd.cl
